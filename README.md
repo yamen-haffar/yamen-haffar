@@ -11,7 +11,7 @@ Business Technology Management student at **Toronto Metropolitan University** (g
 | **[AI Job Agent](https://github.com/yamen-haffar/ai-job-agent)** | Finds jobs at 229 employers, grades fit, writes a résumé checked by an ATS score, fills the application in a browser, waits for my approval | Python, Claude API, Playwright, Supabase, React |
 | **[Kairos](https://github.com/yamen-haffar/kairos)** | Multi-agent AI assistant: iPhone app + web app, gym coach, voice | Swift, SwiftUI, TypeScript, Supabase, Claude API |
 | **[Restaurant Sales Analysis](https://github.com/yamen-haffar/restaurant-sales-analysis)** | 11,145 POS orders into a SQL pipeline reconciled to the cent; the owner changed the menu, specials and prices | Python, SQL, DuckDB, Streamlit |
-| **[Purchase Prediction](https://github.com/yamen-haffar/online-shopper-purchase-prediction)** | Decision tree catches 58% of buyers vs 36% for logistic regression | Python, pandas, scikit-learn |
+| **[Purchase Prediction](https://github.com/yamen-haffar/online-shopper-purchase-prediction)** | Decision tree catches 239 of 494 buyers (48%) vs 35% for logistic regression | Python, pandas, scikit-learn |
 | **[Noggin](https://github.com/yamen-haffar/noggin)** | A brain that lives on my Mac's screen and gets sick when I waste time | Swift, AppKit, SwiftUI |
 | **[TouchLock](https://github.com/yamen-haffar/touchlock)** | Press ⌘⇧L and the next touch locks the Mac | Swift, AppKit |
 | **[reactionsburgers.com](https://github.com/yamen-haffar/reactionsburgers-site)** | Website for my family's burger shop | HTML, CSS, JavaScript, Firebase |
